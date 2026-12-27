@@ -1,0 +1,19 @@
+body {
+    background-color: #0A0A3B !important;
+    color: #FFCB0F !important;
+    font-family: Verdana, sans-serif;
+}
+
+.page-content .wrapper {
+    text-align: center !important;
+    }
+.page-content .wrapper {
+    max-width: 800px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: left !important;
+}
+.wrapper-image {
+    width: 100%;
+    height: auto;
+}
