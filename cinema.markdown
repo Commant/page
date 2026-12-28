@@ -15,7 +15,7 @@ title: "Edgar Baucher : Cinéma et théâtre"
 
 # Acting
 
-- <span style="color: #00FF04;">Bande démo: </span>[https://www.youtube.com/watch?v=AtvGTHhldXY](https://www.youtube.com/watch?v=AtvGTHhldXY).
+- <span style="color: #00FF04;">Bande démo: </span>[https://youtu.be/5e5G1HRMZZI](https://youtu.be/5e5G1HRMZZI).
 
 
 Actuellement à l'Atelier du Jeu Filmé, formation d'acteur à visée professionnelle. J'ai joué dans une dizaine de courts métrages, voici les plus récents:
